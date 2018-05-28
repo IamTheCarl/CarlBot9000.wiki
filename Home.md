@@ -9,17 +9,17 @@ Carl Bot 9000 is broken up into modules. Modules can be individually updated wit
 Modules add features to Carl Bot 9000, some directly affecting you by adding new commands, and others just adding back end support that other modules depend on.
 
 ### Modules that add new commands
-* [Authority](modules/authority)
-* [Channel Stats](modules/channel_stats)
-* [Pelt](modules/pelt)
-* [Pre-ban](modules/pre-ban)
+* [Authority](modules_authority)
+* [Channel Stats](modules_channel_stats)
+* [Pelt](modules_pelt)
+* [Pre-ban](modules_pre-ban)
 
 ### Modules that just support other modules
-* [Command parsing](modules/command_parsing)
-* [Persistence](modules/persistence)
+* [Command parsing](modules_command_parsing)
+* [Persistence](modules_persistence)
 
 ### Modules that are odd
-* [IP Change Detector](modules/ip_change_detector)
-* [Local Terminal](modules/local_terminal)
-* [Local Terminal Utils](modules/local_term_utils)
-* [Upload Avatar](modules/upload_avatar)
+* [IP Change Detector](modules_ip_change_detector)
+* [Local Terminal](modules_local_terminal)
+* [Local Terminal Utils](modules_local_term_utils)
+* [Upload Avatar](modules_upload_avatar)

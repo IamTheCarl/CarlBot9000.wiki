@@ -1,0 +1,25 @@
+# Carl Bot 9000 is the most Carl of any Discord Bot.
+
+## Origin
+
+Carl Bot 9000 was just a simple little project to make it more fun and easy to learn Python for a class I was taking.
+
+## Modules
+Carl Bot 9000 is broken up into modules. Modules can be individually updated without restarting the whole bot.
+Modules add features to Carl Bot 9000, some directly affecting you by adding new commands, and others just adding back end support that other modules depend on.
+
+### Modules that add new commands
+* [Authority](modules/authority)
+* [Channel Stats](modules/channel_stats)
+* [Pelt](modules/pelt)
+* [Pre-ban](modules/pre-ban)
+
+### Modules that just support other modules
+* [Command parsing](modules/command_parsing)
+* [Persistence](modules/persistence)
+
+### Modules that are odd
+* [IP Change Detector](modules/ip_change_detector)
+* [Local Terminal](modules/local_terminal)
+* [Local Terminal Utils](modules/local_term_utils)
+* [Upload Avatar](modules/upload_avatar)

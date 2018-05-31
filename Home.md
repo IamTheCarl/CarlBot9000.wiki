@@ -12,7 +12,7 @@ Modules add features to Carl Bot 9000, some directly affecting you by adding new
 * [Authority](modules_authority)
 * [Channel Stats](modules_channel_stats)
 * [Pelt](modules_pelt)
-* [Pre-ban](modules_pre-ban)
+* [Quotes](modules_quotes)
 
 ### Modules that just support other modules
 * [Command parsing](modules_command_parsing)

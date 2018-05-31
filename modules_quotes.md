@@ -24,6 +24,12 @@ You can bring a quote back using the edit command.
 ### $>quote edit "[new quote]"
 Enables you to change the quote or give a deleted quote text again.
 
+### $>quote chown [quote number] [@mention new owner]
+The owner of the quote or a quote_admin can change the owner of a quote.
+
+### $>quote info [quote number]
+Lists the quote text, the owner, channel of creation, and date of creation for a quote.
+
 ### $>quote setup
 Sets up the quote database. The reason this is not done automatically is so that you have a chance to import quotes. Once setup has been done, you can not import quotes anymore unless you delete the quote database.
 

@@ -5,6 +5,12 @@ Remember the good old days of RoboNitori? Yeah, that was a really sad way for a 
 
 Each of these commands is an extension of the quote command.
 
+### $>quote [number]
+Will print the quote that number is associated with.
+
+### $>quote random
+Will print a random quote.
+
 ### $>quote add "[your quote here]"
 Adds your quote to the quote database. It will be assigned the number of the next open quote slot. If your quote is only one word you won't need the quotation marks around it, but if it has spaces or other white space within it you will need to put it in quote marks. I recommend you just always use the quote marks.
 

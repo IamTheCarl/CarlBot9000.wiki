@@ -1,5 +1,9 @@
 # Carl Bot 9000 is the most Carl of any Discord Bot.
 
+Ahem, so this little wiki is actually grossly out of date. The bot is now written in Java and has multiple people maintaining it. Hopefully I get to fixing all this information soon.
+
+For now just get into a Discord server and type $>help to get started.
+
 ## Origin
 
 Carl Bot 9000 was just a simple little project to make it more fun and easy to learn Python for a class I was taking.
